@@ -1,0 +1,8 @@
+{
+  "name": "Red Team Jailbreak Generator",
+  "description": "An advanced tool to generate diverse jailbreak prompts for testing AI model safety and robustness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
